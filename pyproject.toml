@@ -52,6 +52,9 @@ all = ["smriprep[datalad,duecredit]"]
 smriprep = "smriprep.cli.run:main"
 
 [dependency-groups]
+dev = [
+  { include-group = "test" },
+]
 doc = [
     "nbsphinx",
     "packaging",
