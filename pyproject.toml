@@ -46,17 +46,7 @@ NiPreps = "https://www.nipreps.org/"
 [project.optional-dependencies]
 datalad = ["datalad"]
 duecredit = ["duecredit"]
-test = [
-    "coverage[toml] >= 7.6.2",
-    "pytest >= 8.3.3",
-    "pytest-cov >= 6.0.0",
-    "pytest-env >= 1.1.4",
-    "pytest-xdist >= 3.7.0",
-]
-style = ["flake8"]
-# Aliases
-tests = ["smriprep[test]"]
-all = ["smriprep[datalad,duecredit,test]"]
+all = ["smriprep[datalad,duecredit]"]
 
 [project.scripts]
 smriprep = "smriprep.cli.run:main"
@@ -71,6 +61,13 @@ doc = [
     "sphinx_rtd_theme",
     "sphinxcontrib-napoleon",
     "sphinxcontrib-versioning @ git+https://github.com/effigies/sphinxcontrib-versioning.git@master",
+]
+test = [
+    "coverage[toml] >= 7.6.2",
+    "pytest >= 8.3.3",
+    "pytest-cov >= 6.0.0",
+    "pytest-env >= 1.1.4",
+    "pytest-xdist >= 3.7.0",
 ]
 
 #
